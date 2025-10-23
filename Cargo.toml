@@ -1,0 +1,17 @@
+[package]
+name = "rpa_extraction_tool"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+makepad-widgets ={ git = "https://github.com/makepad/makepad", rev = "c2830a9f51c250b65a1bf9f385427fef931f69bb"}
+
+tokio = { version = "1.45.0", features = ["full"] }
+flate2 = "1.1.1"
+serde = { version = "1.0.130", features = ["derive"] }
+rfd = "0.15"
+serde-pickle = "1.2"
+anyhow = "1.0"
+thiserror = "2.0.0"
+rayon = "1.10.0"
+memmap2 = "0.9.5"
